@@ -344,6 +344,44 @@ a {
   object-fit: contain;
 }
 
+.eldara-banners {
+  display: grid;
+  gap: 40px;
+  max-width: 900px;
+  margin: 28px auto 0;
+}
+
+.eldara-banner {
+  min-width: 0;
+  margin: 0;
+}
+
+.eldara-banner a {
+  display: block;
+}
+
+.eldara-banner img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+}
+
+.eldara-banner figcaption {
+  margin-top: 16px;
+}
+
+.eldara-banner h3 {
+  margin: 0 0 8px;
+  color: var(--brand-blue-dark);
+  font-size: 1.25rem;
+}
+
+.eldara-banner p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
 .contact-lines {
   display: grid;
   gap: 10px;
