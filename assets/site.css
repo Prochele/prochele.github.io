@@ -382,6 +382,74 @@ a {
   line-height: 1.65;
 }
 
+.eldara-download {
+  border-top: 1px solid var(--line);
+  background: var(--soft);
+  text-align: center;
+}
+
+.eldara-download .lede {
+  margin-inline: auto;
+}
+
+.eldara-store-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 28px;
+  margin-top: 20px;
+}
+
+.eldara-play-link {
+  display: block;
+  border-radius: 10px;
+}
+
+.eldara-play-link img {
+  width: 224px;
+  height: auto;
+}
+
+.eldara-play-link:focus-visible {
+  outline: 3px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+
+.eldara-app-store {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 10px 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+  text-align: left;
+}
+
+.eldara-app-store img {
+  flex-shrink: 0;
+}
+
+.eldara-store-status,
+.eldara-store-name {
+  display: block;
+}
+
+.eldara-store-status {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.eldara-store-name {
+  color: var(--ink);
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
 .contact-lines {
   display: grid;
   gap: 10px;
